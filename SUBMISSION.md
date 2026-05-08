@@ -1,6 +1,6 @@
 # Post-Call Processing Pipeline — Design Document
 
-**Author:** Juimandal  
+**Author:** Jui Mandal  
 **Date:** 2026-05-07
 
 ---
